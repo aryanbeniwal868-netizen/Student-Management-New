@@ -9,7 +9,7 @@ A Spring Boot REST API for managing students and their courses, backed by MySQL.
 - MySQL
 - Maven
 - JUnit 5 & MockMvc
-
+ 
 ## Project Structure
 
 - `Student.java` / `Course.java` — JPA entities with a one-to-many relationship (`Student` -> `Course`)
